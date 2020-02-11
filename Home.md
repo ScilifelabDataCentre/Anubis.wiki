@@ -1,4 +1,4 @@
 Welcome to the Anubis wiki!
 
-- [Instructions for admins](Instruction-for-admins)
-- [Instructions for reviewers](Instruction-for-reviewers)
+- [Instructions for admins](Instructions-for-admins)
+- [Instructions for reviewers](Instructions-for-reviewers)
