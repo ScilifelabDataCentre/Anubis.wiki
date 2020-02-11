@@ -16,11 +16,11 @@
 # Standard workflow for a reviewer
 
 1. Click on the item "My reviews" in the top menu. The number on a yellow background shows how many unfinalized reviews the reviewer has to deal with.
-2. The list of all reviews for the reviewer (user account) are shown in a list.
-3. Click on the link "Review" to view a review of a proposal.
+2. The list of all reviews for your user account are shown in a table.
+3. Click on the link "Review" to view the review of the proposal on that line in the table.
 4. Edit the review.
-5. Click **Finalize** to indicate that you are done with a review.
-6. Until the **due** date for reviews in the all, a reviewer may **Unfinalize** a review and continue editing it.
+5. Click **Finalize** to indicate that you are done with the review.
+6. Until the **due** date for reviews in the call, you may **Unfinalize** a review to resume editing it.
 7. To view the proposal of the review, click the link to the proposal (in the title; tip: do right-hand click and "Open in new tab")
 
 When no number on a yellow background is visible in the top menu, your reviews are done. 
